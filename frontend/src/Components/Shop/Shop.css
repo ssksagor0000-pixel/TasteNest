@@ -1,0 +1,199 @@
+.shop-home{
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 88vh;
+  margin-top: 86px;
+}
+
+.home-design {
+    display: flex;
+    gap: -50px;
+   
+}
+
+.home-design img {
+    height: 300px;
+    margin-left: 170px;
+    margin-top: 140px;
+}
+
+
+.home-design .borger-image {
+    height: 400px;
+    margin-top: 70px;
+    margin-left: -30px;
+}
+
+
+.home-botton {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+   
+}
+
+.home-botton img {
+    height: 11px;
+     cursor: pointer;
+     margin-top: 10px;
+}
+
+.home-botton .botton {
+    height: 40px;
+     cursor: pointer;
+     margin-top: -10px;
+}
+
+.About-The {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.About-The span {
+    color: #F3274C;
+}
+
+.About-The h1 {
+    margin-top: 10px;
+    font-weight: 900;
+}
+
+.About-The img {
+    height: 450px;
+    margin-top: 20px;
+}
+
+
+.section-title  img {
+    height: 200px;
+    margin-top: 50px;
+}
+
+.dot-image {
+    text-align: center;
+}
+
+.dot-image img{
+    margin-left: 10px;
+    cursor: pointer;
+    height: 10px;
+}
+
+.shop_10 {
+    text-align:  center;
+    margin-top: 100px;
+}
+
+.shop_10 img {
+    height: 400px;
+    width: 100%;
+}
+
+.shop_10 .section-title img {
+    height: 600px;
+    width: 70%;
+}
+
+.shop_10 .section-title .shop_12 {
+    height: 600px;
+    margin-top: 100px;
+}
+
+
+.shop_13 {
+    text-align: center;
+    margin-top: 100px;
+} 
+
+
+.shop_13 span {
+    color: #F3274C;
+}
+
+.shop_13 h1 {
+   font-weight: 900;
+   margin-top: 10px;
+}
+
+
+.shop_13 img {
+    height: 400px;
+    margin-top: 40px;
+}
+
+
+.shop_14 {
+    text-align: center;
+    margin-top: 100px;
+} 
+
+
+.shop_14 span {
+    color: #929292;
+     margin-top: 40px;
+}
+
+.shop_14 h1 {
+   font-weight: 900;
+  
+}
+
+
+.shop_14 img {
+    height: 400px;
+    margin-top: 40px;
+}
+
+.shop_14 p span {
+    color: #F3274C;
+    font-weight: 700;
+}
+
+.shop_14 .shop_15 {
+    margin-top: 150px;
+}
+
+.follow-ravisThemes {
+    text-align: center;
+    margin-top: 100px;
+}
+
+
+.follow-ravisThemes img {
+    height: 50px;
+}
+
+
+.follow-ravisThemes h1 {
+    font-weight: 900;
+    margin-top: 20px;
+}
+
+.follow-ravisThemes p {
+    margin-top: 5px;
+    color: #929292;
+}
+
+.follow-ravisThemes .shop_16 {
+    margin-top: 25px;
+    width: 70%;
+    height: 200px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

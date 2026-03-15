@@ -1,6 +1,6 @@
 import React from 'react';
 import './Home.css';
-import home from '../../Assets/home.png';
+import home_image from '../../Assets/home_image.png';
 import home2 from '../../Assets/home2.png';
 import rs_bullets from '../../Assets/rs_bullets.png';
 import Overlay_Border from '../../Assets/Overlay_Border.png';
@@ -34,7 +34,7 @@ const Home = () => {
   return (
      <>
      {/* Home Section */}
-    <div className="container" style={{backgroundImage: `url(${home})`,backgroundSize: "cover",backgroundPosition: "center",width: "100%",height: "85vh" }}
+    <div className="container" style={{backgroundImage: `url(${home_image})`,backgroundSize: "cover",backgroundPosition: "center",width: "100%",height: "89vh" }}
     >
       <div className="home-section">
         <img src={home2} alt="" />
@@ -153,8 +153,29 @@ const Home = () => {
       </div>
 
 
-      <div className="S_bbq">
-        <img src={Reserve} alt="" />
+
+      <div className="reserve">
+        <div className="reserve-table">
+          <h1> Reserve <br /> <span>a Table</span></h1>
+         <p> Discover our New Menu !</p>
+        </div>
+
+
+        <div className="input-section">
+        <div className=" input-sec">
+          <input type="text" placeholder='No of Guest' className='width-input'/>
+          <input type="text" placeholder='Date'/>
+          <input type="text" placeholder='Time'/>
+        </div>
+
+        <div className="input-sec">
+           <input type="text" placeholder='Full Name' className='width-input' />
+          <input type="number" placeholder='Phone No' className='width-input' />
+        </div>
+        <div className="botton-border">
+          <button> Submit</button>
+        </div>
+        </div>
       </div>
 
 

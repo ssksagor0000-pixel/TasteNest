@@ -1,0 +1,145 @@
+.home-conteinar {
+    background-color: brown;
+    height: 100vh;
+    text-align: center;
+    margin-top: 40px;
+    margin-left: -130px;
+}
+
+.home-conteinar .blog_1 {
+    height: 390px;
+    width: 70%;
+    margin-top: 140px;
+    margin-left: 110px;
+}
+
+.banner-section {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.banner-section img{
+    height: 500px;
+    width: 100%;
+}
+
+.blog-flex {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.blog-flex img {
+    height: 350px;
+    width: 100%;
+}
+
+
+.blog-flex .blog_4 {
+    height: 500px;
+    width: 100%;
+}
+
+.blog-flex .blog_5 {
+    height: 920px;
+    width: 75%;
+    margin-top: 100px;
+}
+
+.blog-flex .blog_6 {
+    height: 430px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.blog-flex .blog_7 {
+    height: 250px;
+    width: 75%;
+    margin-top: 100px;
+}
+
+.blog-flex .blog_8 {
+    height: 430px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.banner-section .blog-flex-2 {
+    display: flex;
+    margin-top: 100px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.blog-flex-2 .blog_9 {
+    width: 45%;
+    height: 340px;
+}
+
+.blog-flex-2 .blog_10 {
+    width: 35%;
+    height: 340px;
+}
+
+
+.blog-flex .blog_11 {
+    height: 530px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+
+.blog-flex .blog_12 {
+    height: 350px;
+    width: 55%;
+    margin-top: 100px;
+}
+
+.delibary-section {
+    background-color: #EE284B;
+    width: 900px;
+    height: 400px;
+    margin-left: 230px;
+     display: flex;
+     margin-top: 20px;
+     justify-content: space-around;
+}
+
+.delibary-section p {
+    color: #FFC222;
+     margin-top: 90px;
+}
+
+.delibary-section h1 {
+    font-weight: 900;
+   
+}
+
+.delibary-section span {
+    color: #FFC222;
+}
+
+.delibary-section button {
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+
+
+.blog_14 img {
+    height: 300px;
+    margin-top: 50px;
+}
+
+
+.blog_13 {
+    height: 250px;
+    width: 100%;
+    margin-top: 100px;
+}
+

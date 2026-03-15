@@ -10,64 +10,83 @@ const Navbar = () => {
   return (
     <nav className="navbar">
 
-      {/* Logo */}
+      
       <div className="logo">
         <Link to="/">
           <img src={TasteNest} alt="TasteNest Logo" />
         </Link>
       </div>
 
-      {/* Menu */}
+     
       <ul className="nav-links">
+
         <li>
-          <Link to="/">
-            Home <img src={Symbol} alt="" />
-          </Link>
+          <details>
+            <summary>
+              Home <img src={Symbol} alt="" />
+            </summary>
+
+            <ul className="dropdown">
+              <li>
+                <Link to="/">Home</Link>
+              </li>
+              <li>
+                <Link to="/hometwo">HomeTwo</Link>
+              </li>
+            </ul>
+          </details>
         </li>
+
+
         <li>
           <Link to="/about">About Us</Link>
         </li>
+
         <li>
           <Link to="/shop">
             Shop <img src={Symbol} alt="" />
           </Link>
         </li>
+
         <li>
           <Link to="/blog">
             Blog <img src={Symbol} alt="" />
           </Link>
         </li>
+
         <li>
           <Link to="/pages">
             Pages <img src={Symbol} alt="" />
           </Link>
         </li>
+
         <li>
           <Link to="/contact">Contact</Link>
         </li>
+
       </ul>
 
-      {/* Right Side */}
+     
       <div className="nav-right">
-        {/* Shopping Cart */}
+
+       
         <div className="cart">
           <Link to="/shop">
-            <FaShoppingCart className="shoping" />
+            <FaShoppingCart className="shopping" />
           </Link>
           <span className="cart-count">0</span>
         </div>
 
-        {/* Contact Button */}
+       
         <Link to="/contact">
           <button className="contact-btn">Contact Us</button>
         </Link>
 
-        {/* Menu Icon */}
+       
         <div className="menu-icon">
-          <Link to="/pages">
-            <img src={Container} alt="Menu Icon" />
-          </Link>
+          <img src={Container} alt="Menu Icon" />
         </div>
+
       </div>
     </nav>
   );
